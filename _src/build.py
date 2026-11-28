@@ -162,9 +162,9 @@ def card(slug, campaign):
     cv = cover(slug)
     pic = img(cv, f'{"Okładka" if pl else "Cover of"} {p["name"]}', "card-img flat" if slug == "before-after-legacy-bundle" else "card-img") if cv else ""
     badge = (f'<span class="badge badge-free">{"Za darmo" if pl else "Free"}</span>' if p["free"] else
-             (f'<span class="badge badge-save">{"Oszczędzasz" if pl else "Save"} {"$10" if slug == "before-after-legacy-bundle" else ""}</span>'
+             (f'<span class="badge badge-save">{"Oszczędzasz" if pl else "Save"} {"$10 vs separate" if slug == "before-after-legacy-bundle" else ""}</span>'
               if p.get("was") else ""))
-    was = f' <s>{e(p["was"])}</s>' if p.get("was") else ""
+    was = (f' <span class="was-note">({"osobno" if pl else "separately"} {e(p["was"])})</span>') if p.get("was") else ""
     search = e(f'{p["name"]} {p["text"]} {" ".join(p["formats"])} {p["tab"]}'.lower())
     return f"""<article class="card tab-{p["color"]}" data-cat="{p["coll"]}{" free" if p["free"] else ""}" data-q="{search}">
   <a class="card-link" href="{purl(slug)}">
@@ -275,7 +275,7 @@ def build_home():
         <li>{ICON["check"]}Executor expense log with running totals</li>
       </ul>
       <p class="feature-cta"><a class="btn btn-lg" href="/kept-kindly/">See the planners</a>
-      <span class="from">Bundle $32 <s>$42</s></span></p>
+      <span class="from">Bundle $32 <span class="was-note">(separately $42)</span></span></p>
     </div>
   </div>
 </section>
@@ -460,7 +460,7 @@ def build_product(slug):
         for i, x in enumerate(previews)) if len(previews) > 1 else ""
     gallery = (f'<div class="gallery"><div class="gallery-main">{img(main, f"{title}, cover", "main-img", eager=True, sizes="(max-width: 52rem) 100vw, 34rem")}</div>'
                f'{"<ul class=thumbs>" + thumbs + "</ul>" if thumbs else ""}</div>') if main else ""
-    was = f' <s>{e(p["was"])}</s>' if p.get("was") else ""
+    was = (f' <span class="was-note">({"osobno" if pl else "separately"} {e(p["was"])})</span>') if p.get("was") else ""
     chips = "".join(f"<li>{e(s)}</li>" for s in specs)
     inside_html = ("<h2>" + ("Co jest w środku" if pl else "What’s inside") + "</h2><ul class=\"inside\">" +
                    "".join(f"<li>{ICON['check']}<span>{e(x)}</span></li>" for x in inside) + "</ul>") if inside else ""
