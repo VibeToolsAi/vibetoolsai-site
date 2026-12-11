@@ -145,7 +145,7 @@ def page(*, path, lang, title, description, body, alt=None, image=None, jsonld=N
     <div><p class="foot-seller">{e(SELLER_PL if pl else SELLER)}</p>
     <p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
     <p>{e(disclaimer)}</p>
-    <p class="foot-links">{legal}<a href="https://vibetoolsai.gumroad.com/?utm_source=getvibetoolsai&amp;utm_medium=website&amp;utm_campaign=footer">{"Sklep na Gumroad" if pl else "Shop on Gumroad"}</a></p></div>
+    <p class="foot-links">{legal}</p></div>
   </div>
 </footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "9d51a0df89e349e8a72bfd030b526cf3"}}'></script><!-- End Cloudflare Web Analytics -->
@@ -506,8 +506,7 @@ def build_product(slug):
           <button class="btn btn-lg btn-block" type="submit">{e(sf["button"])}</button>
           <p class="su-note">{"Link do pobrania przyjdzie e-mailem w ciągu minuty. Jeśli zaznaczysz zgodę na maile, najpierw poprosimy o potwierdzenie adresu." if pl else "Your download link arrives by email within a minute. If you tick the box for emails, we’ll ask you to confirm your address first."} <a href="{priv}">{"Polityka prywatności" if pl else "Privacy policy"}</a></p>
           <p class="su-msg" role="status" aria-live="polite"></p>
-        </form>
-        <p class="su-alt">{"Wolisz Gumroad?" if pl else "Prefer Gumroad?"} <a href="{buy_url(slug, camp)}">{"Pobierz tam" if pl else "Download it there"}</a></p>"""
+        </form>"""
         dl = ("Za darmo, wysyłka e-mailem" if pl else "Free, sent to your inbox")
         pay = ("Bez spamu: inne maile tylko za Twoją zgodą" if pl else "No spam: other emails only if you opt in")
         delivery = ("Wpisz e-mail, a link do pobrania przyjdzie w ciągu minuty." if pl else
