@@ -79,7 +79,7 @@ DETAILS = {
                 "nurse or lawyer. In an emergency, call 911.",
     },
     "executor-checklist": {
-        "title": "Executor Checklist & Expense Log: Estate Settlement Tracker (US + Canada)",
+        "title": "Executor Checklist & Expense Log (US + Canada)",
         "seo": "Executor checklist and estate settlement tracker: task list, asset inventory, creditor log and executor expense log. Printable PDF + spreadsheet.",
         "lede": "Being an executor is months of paperwork. Keep every task, asset, creditor, payment and decision in one place, "
                 "with an expense log that keeps a running total of what the estate owes you.",

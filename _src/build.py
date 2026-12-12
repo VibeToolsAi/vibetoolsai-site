@@ -427,7 +427,7 @@ def build_kept_kindly():
 </section>
 """
     return page(path="/kept-kindly/", lang="en", image="kept-kindly-legacy-planner-1",
-                title="Kept Kindly: legacy planner, after death checklist and executor tracker (US + Canada)",
+                title="Kept Kindly: legacy planner, after-death checklist (US + Canada)",
                 description="Printable end-of-life planner, after death checklist for family and executor checklist with expense log. "
                             "PDF in US Letter and A4 plus Excel and Google Sheets spreadsheets.",
                 body=body)
@@ -564,7 +564,7 @@ def build_product(slug):
 </section>
 """
     return page(path=purl(slug), lang=p["lang"], image=main, jsonld=ld, script=True,
-                title=f"{title} · VibeToolsAI", description=seo, body=body)
+                title=(f"{title} · VibeToolsAI" if len(title) <= 55 else title), description=seo, body=body)
 
 
 def build_legal(path, lang, title, description, content, alt=None):
