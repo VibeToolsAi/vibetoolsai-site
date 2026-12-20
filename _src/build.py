@@ -160,7 +160,7 @@ def card(slug, campaign):
     p = PRODUCTS[slug]
     pl = p["lang"] == "pl"
     cv = cover(slug)
-    pic = img(cv, f'{"Okładka" if pl else "Cover of"} {p["name"]}', "card-img flat" if slug == "before-after-legacy-bundle" else "card-img") if cv else ""
+    pic = img(cv, f'{"Okładka:" if pl else "Cover of"} {p["name"]}', "card-img flat" if slug == "before-after-legacy-bundle" else "card-img") if cv else ""
     badge = (f'<span class="badge badge-free">{"Za darmo" if pl else "Free"}</span>' if p["free"] else
              (f'<span class="badge badge-save">{"Oszczędzasz" if pl else "Save"} {"$10 vs separate" if slug == "before-after-legacy-bundle" else ""}</span>'
               if p.get("was") else ""))
@@ -456,9 +456,9 @@ def build_product(slug):
     camp = f"product-{slug}"
     main = previews[0] if previews else None
     thumbs = "".join(
-        f'<li><a href="/assets/p/{x}.jpg" data-swap="/assets/p/{x}.jpg">{img(x, f"{title}, page preview {i + 1}", sizes="5rem")}</a></li>'
+        f'<li><a href="/assets/p/{x}.jpg" data-swap="/assets/p/{x}.jpg">{img(x, f"{title}, {'podgląd strony' if pl else 'page preview'} {i + 1}", sizes="5rem")}</a></li>'
         for i, x in enumerate(previews)) if len(previews) > 1 else ""
-    gallery = (f'<div class="gallery"><div class="gallery-main">{img(main, f"{title}, cover", "main-img", eager=True, sizes="(max-width: 52rem) 100vw, 34rem")}</div>'
+    gallery = (f'<div class="gallery"><div class="gallery-main">{img(main, f"{title}, {'okładka' if pl else 'cover'}", "main-img", eager=True, sizes="(max-width: 52rem) 100vw, 34rem")}</div>'
                f'{"<ul class=thumbs>" + thumbs + "</ul>" if thumbs else ""}</div>') if main else ""
     was = (f' <span class="was-note">({"osobno" if pl else "separately"} {e(p["was"])})</span>') if p.get("was") else ""
     chips = "".join(f"<li>{e(s)}</li>" for s in specs)
@@ -475,7 +475,7 @@ def build_product(slug):
     if d and d.get("translate"):
         subj = f"{'Wersja językowa' if pl else 'Language version'}: {p['name']}"
         from urllib.parse import quote
-        lang_req = (f'<p class="lang-req">{"Potrzebujesz po angielsku albo w innym języku?" if pl else "Need it in Polish or another language?"} '
+        lang_req = (f'<p class="lang-req">{"Potrzebujesz wersji angielskiej albo w innym języku?" if pl else "Need it in Polish or another language?"} '
                     f'<a href="mailto:{EMAIL}?subject={quote(subj)}">{"Napisz do nas" if pl else "Ask us"}</a>. '
                     f'{"Przygotujemy wersję i wyślemy Ci e-mail, gdy będzie gotowa w sklepie." if pl else "We’ll prepare it and email you when it’s ready in the shop."}</p>')
     related = [s for s in (EN_ORDER if not pl else PL_ORDER) if PRODUCTS[s]["coll"] == p["coll"] and s != slug][:4]
@@ -588,7 +588,7 @@ def build_thanks(pl=False):
             ["before-after-legacy-bundle", "kept-kindly-legacy-planner", "kept-kindly-caregiver-binder"]
     cards = "\n".join(card(s, "thanks") for s in picks if s in PRODUCTS)
     if pl:
-        h1, lede = "Gotowe, jesteś zapisany!", "Twój darmowy plik jest już w drodze. Za chwilę znajdziesz go w skrzynce (zajrzyj też do spamu i zakładki Oferty)."
+        h1, lede = "Gotowe, zapis przyjęty!", "Twój darmowy plik jest już w drodze. Za chwilę znajdziesz go w skrzynce (zajrzyj też do spamu i zakładki Oferty)."
         cnt, go, stay, more = "Za <b id=t>10</b> s przeniesiemy Cię do sklepu.", "Przejdź teraz", "Zostań tutaj", "Może się przydać"
     else:
         h1, lede = "You’re in!", "Your free sheet is on its way. It will be in your inbox in a minute (check spam and the Promotions tab too)."

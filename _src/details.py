@@ -231,7 +231,7 @@ DETAILS = {
         "lede": "Faktury są w KSeF, ale nadal trzeba ustalić, kto co pobiera i czego księgowy w systemie nie zobaczy. Teczka zbiera to w jednym miejscu.",
         "inside": [
             "Zamknięcie miesiąca: 10 punktów × 14 miesięcy z % gotowości",
-            "Wyjątki poza KSeF: paragony z NIP, faktury zagraniczne, dla konsumentów",
+            "Wyjątki poza KSeF: paragony z NIP-em, faktury zagraniczne i faktury dla konsumentów",
             "Checklista zamknięcia do druku",
             "Gotowy szablon wiadomości do księgowego",
             "Lista uprawnień, dziennik i kluczowe daty",
@@ -243,7 +243,7 @@ DETAILS = {
     "ksef-toolkit-jdg": {
         "title": "KSeF Toolkit: 30 promptów AI dla JDG",
         "seo": "30 promptów ChatGPT po polsku dla JDG o KSeF: przypomnienia dla klientów, e-maile z fakturami, FAQ, checklisty i komunikacja z dostawcami.",
-        "lede": "Klienci pytają o PDF, dostawcy spóźniają numer KSeF, biuro chce zestawienia. Gotowe prompty, żeby nie pisać tych maili od zera.",
+        "lede": "Klienci pytają o PDF, dostawcy spóźniają się z numerem KSeF, biuro chce zestawienia. Gotowe prompty, żeby nie pisać tych maili od zera.",
         "inside": [
             "Przypomnienia dla klientów (6)", "Szkice e-maili z fakturami (6)", "FAQ gotowości do weryfikacji (6)",
             "Checklisty procesów jako prompty (6)", "Komunikacja z dostawcami (6)",
@@ -285,7 +285,7 @@ DETAILS = {
     "paliwo-w-15-minut": {
         "translate": True,
         "title": "Paliwo w 15 minut: 101 szybkich posiłków przed i po treningu",
-        "seo": "Ebook: 101 posiłków przed i po treningu w 15 minut, z makro, wersją REDUKCJA i MASA, kosztem porcji i listami zakupów.",
+        "seo": "Ebook: 101 posiłków przed treningiem i po nim, gotowych w 15 minut, z makro, wersją REDUKCJA i MASA, kosztem porcji i listami zakupów.",
         "lede": "Wracasz z treningu, a na gotowanie masz kwadrans. 101 posiłków ze zwykłych produktów, każdy z policzonym makro i dwiema wersjami gramatur.",
         "inside": [
             "Przekąski i pełne posiłki przed treningiem", "Koktajle, szybkie przekąski i pełne posiłki po treningu",
