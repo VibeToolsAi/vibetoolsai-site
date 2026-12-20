@@ -591,7 +591,7 @@ def build_thanks(pl=False):
         h1, lede = "Gotowe, zapis przyjęty!", "Twój darmowy plik jest już w drodze. Za chwilę znajdziesz go w skrzynce (zajrzyj też do spamu i zakładki Oferty)."
         cnt, go, stay, more = "Za <b id=t>10</b> s przeniesiemy Cię do sklepu.", "Przejdź teraz", "Zostań tutaj", "Może się przydać"
     else:
-        h1, lede = "You’re in!", "Your free sheet is on its way. It will be in your inbox in a minute (check spam and the Promotions tab too)."
+        h1, lede = "You’re in!", "Your free file is on its way. It will be in your inbox in a minute (check spam and the Promotions tab too)."
         cnt, go, stay, more = "Taking you to the shop in <b id=t>10</b> s.", "Go now", "Stay here", "You might also like"
     body = f"""<section class="hero"><div class="wrap narrow thanks">
 <h1>{h1}</h1>
@@ -656,6 +656,26 @@ def build_free_download_ksef():
     return html.replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"', 1)
 
 
+def build_free_download_ai_test():
+    """Download page for the free 10-Job AI Test (linked from the MailerLite delivery email)."""
+    path = "/free/10-job-ai-test/"
+    picks = [s for s in ("local-business-ai-playbook", "teacher-ai-planner") if s in PRODUCTS]
+    cards = "\n".join(card(s, "free-download-ai-test") for s in picks)
+    body = f"""<section class="hero"><div class="wrap narrow thanks">
+<h1>Your free kit: The 10-Job AI Test</h1>
+<p class="lede">Ten everyday business jobs, the prompts and 50 pass-or-fail checks. Open a <b>new chat</b>, paste the first prompt and count what passes.</p>
+<p class="countdown"><a class="btn btn-lg" href="/files/The-10-Job-AI-Test-v1.0-Letter.pdf" download>Download (US Letter)</a>
+<a class="btn btn-lg btn-ghost" href="/files/The-10-Job-AI-Test-v1.0-A4.pdf" download>Download (A4)</a></p>
+<p class="su-note">General information, not legal, tax or financial advice. Not affiliated with any AI provider. Problems with the file? Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+</div></section>
+<section class="shop"><div class="wrap"><div class="shop-head"><h2>Ready-made prompts for your work</h2></div><div class="grid grid-3">
+{cards}
+</div></div></section>"""
+    html = page(path=path, lang="en", title="Download: The 10-Job AI Test · VibeToolsAI",
+                description="Download the free 10-Job AI Test for small business.", body=body)
+    return html.replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"', 1)
+
+
 def write(rel, text):
     p = ROOT / rel
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -679,6 +699,7 @@ def main():
     write("404.html", build_404())
     write("thanks/index.html", build_thanks())
     write("free/where-it-all-is/index.html", build_free_download())
+    write("free/10-job-ai-test/index.html", build_free_download_ai_test())
     write("pl/dziekujemy/index.html", build_thanks(pl=True))
     write("pl/darmowe/licznik-10k/index.html", build_free_download_ksef())
     sm = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>" for u in urls)

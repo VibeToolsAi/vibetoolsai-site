@@ -104,7 +104,7 @@
           f.querySelectorAll('input, label').forEach(function (el) { el.hidden = true; });
           btn.hidden = true;
           msg.textContent = pl ? 'Gotowe! Sprawdź skrzynkę i kliknij link potwierdzający (zajrzyj też do spamu). Potem od razu przyjdzie plik.'
-                               : 'Done! Check your inbox and click the confirmation link (check spam too). Your sheet follows right after.';
+                               : 'Done! Check your inbox and click the confirmation link (check spam too). Your file follows right after.';
         } else {
           btn.disabled = false;
           msg.textContent = pl ? 'Nie udało się zapisać. Sprawdź adres i spróbuj ponownie.' : 'That didn’t work. Check the address and try again.';
