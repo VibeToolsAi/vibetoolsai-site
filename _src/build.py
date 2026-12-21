@@ -96,7 +96,7 @@ def page(*, path, lang, title, description, body, alt=None, image=None, jsonld=N
                 f'<meta property="product:price:currency" content="{offer["priceCurrency"]}">\n'
                 f'<meta property="og:availability" content="instock">') if offer else ""
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
-    js = '<script src="/assets/shop.js" defer></script>' if script else ""
+    js = '<script src="/assets/shop.js?v=20261221" defer></script>' if script else ""
     if not pl:
         js += '<script src="/assets/bf.js" defer></script>'
     legal = ('<a href="/pl/polityka-prywatnosci/">Polityka prywatności</a><a href="/terms/#pl">Regulamin</a>' if pl else
