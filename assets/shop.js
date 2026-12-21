@@ -96,6 +96,11 @@
       .then(function (r) { return r.json(); })
       .then(function (d) {
         if (d && d.success) {
+          if (f.getAttribute('data-direct')) {
+            // No delivery email for this product: open the download page right away.
+            window.location.href = f.getAttribute('data-direct');
+            return;
+          }
           if (!f.consent.checked) {
             // Delivery-only form has no confirmation step: go straight to the thank-you page.
             window.location.href = pl ? '/pl/dziekujemy/' : '/thanks/';

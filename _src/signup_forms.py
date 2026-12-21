@@ -20,4 +20,14 @@ SIGNUP = {
         "consent_text": ("Tak, wysyłajcie mi też maile VibeToolsAI o KSeF i narzędziach dla JDG: praktyczne wskazówki, "
                          "nowe produkty i okazjonalne oferty. Mogę się wypisać w każdej chwili."),
     },
+    "dmiiwi": {  # The 10-Job AI Test (EN) -> groups "10-Job AI Test (all)" / + "VibeToolsAI EN – Emails OK (consent v1)"
+        "plain": "207330061841336278",
+        "consent": "207330063411054102",
+        "lang": "en",
+        "button": "Get the free test",
+        # No delivery email (MailerLite Free: 3 active automations already in use): the download page opens right after sign-up.
+        "direct": "/free/10-job-ai-test/",
+        "consent_text": ("Yes, also send me VibeToolsAI emails: practical tips on using AI in a small business, "
+                         "new tools and occasional offers. I can unsubscribe at any time."),
+    },
 }

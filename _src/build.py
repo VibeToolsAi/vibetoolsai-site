@@ -499,18 +499,28 @@ def build_product(slug):
     if sf:
         base = f"https://assets.mailerlite.com/jsonp/{ML_ACCOUNT}/forms/"
         priv = "/pl/polityka-prywatnosci/" if pl else "/privacy/"
-        signup_html = f"""<form class="signup" data-ml-plain="{base}{sf['plain']}/subscribe" data-ml-consent="{base}{sf['consent']}/subscribe" novalidate>
+        direct = f' data-direct="{sf["direct"]}"' if sf.get("direct") else ""
+        if sf.get("direct"):
+            su_note = ("Plik pobierzesz od razu po zapisie. Jeśli zaznaczysz zgodę na maile, poprosimy też o potwierdzenie adresu." if pl
+                    else "Your download opens right after you sign up. If you tick the box for emails, we’ll also ask you to confirm your address.")
+        else:
+            su_note = ("Link do pobrania przyjdzie e-mailem w ciągu minuty. Jeśli zaznaczysz zgodę na maile, najpierw poprosimy o potwierdzenie adresu." if pl
+                    else "Your download link arrives by email within a minute. If you tick the box for emails, we’ll ask you to confirm your address first.")
+        signup_html = f"""<form class="signup" data-ml-plain="{base}{sf['plain']}/subscribe" data-ml-consent="{base}{sf['consent']}/subscribe"{direct} novalidate>
           <label for="su-email">{"Twój e-mail" if pl else "Your email"}</label>
           <input id="su-email" type="email" name="email" required autocomplete="email" placeholder="{"ty@przyklad.pl" if pl else "you@example.com"}">
           <label class="su-consent"><input type="checkbox" name="consent"> <span>{e(sf["consent_text"])}</span></label>
           <button class="btn btn-lg btn-block" type="submit">{e(sf["button"])}</button>
-          <p class="su-note">{"Link do pobrania przyjdzie e-mailem w ciągu minuty. Jeśli zaznaczysz zgodę na maile, najpierw poprosimy o potwierdzenie adresu." if pl else "Your download link arrives by email within a minute. If you tick the box for emails, we’ll ask you to confirm your address first."} <a href="{priv}">{"Polityka prywatności" if pl else "Privacy policy"}</a></p>
+          <p class="su-note">{su_note} <a href="{priv}">{"Polityka prywatności" if pl else "Privacy policy"}</a></p>
           <p class="su-msg" role="status" aria-live="polite"></p>
         </form>"""
-        dl = ("Za darmo, wysyłka e-mailem" if pl else "Free, sent to your inbox")
+        dl = ("Za darmo, wysyłka e-mailem" if pl else "Free, sent to your inbox") if not sf.get("direct") else ("Za darmo, pobranie od razu" if pl else "Free, instant download")
         pay = ("Bez spamu: inne maile tylko za Twoją zgodą" if pl else "No spam: other emails only if you opt in")
         delivery = ("Wpisz e-mail, a link do pobrania przyjdzie w ciągu minuty." if pl else
                     "Enter your email and your download link arrives within a minute.")
+        if sf.get("direct"):
+            delivery = ("Wpisz e-mail, a strona pobierania otworzy się od razu." if pl else
+                        "Enter your email and the download page opens right away.")
     guarantee = ("Plik nie działa albo nie zgadza się z opisem? Napisz w ciągu 14 dni, poprawimy go lub zwrócimy pieniądze."
                  if pl else "File broken or not as described? Email within 14 days and we’ll fix, replace or refund it.")
     amount, cur = price_number(p)
@@ -666,7 +676,7 @@ def build_free_download_ai_test():
 <p class="lede">Ten everyday business jobs, the prompts and 50 pass-or-fail checks. Open a <b>new chat</b>, paste the first prompt and count what passes.</p>
 <p class="countdown"><a class="btn btn-lg" href="/files/The-10-Job-AI-Test-v1.0-Letter.pdf" download>Download (US Letter)</a>
 <a class="btn btn-lg btn-ghost" href="/files/The-10-Job-AI-Test-v1.0-A4.pdf" download>Download (A4)</a></p>
-<p class="su-note">General information, not legal, tax or financial advice. Not affiliated with any AI provider. Problems with the file? Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p class="su-note">If you ticked the box for emails, check your inbox for a confirmation link (check spam too). General information, not legal, tax or financial advice. Not affiliated with any AI provider. Problems with the file? Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 </div></section>
 <section class="shop"><div class="wrap"><div class="shop-head"><h2>Ready-made prompts for your work</h2></div><div class="grid grid-3">
 {cards}
