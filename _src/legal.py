@@ -39,10 +39,10 @@ screenshot of an empty page. If you send filled-in content anyway, we will delet
 <tbody>
 <tr><td><strong>Showing you this website</strong></td><td>IP address, date and time, page requested, browser type, recorded by our hosting provider in server logs</td>
 <td>Art. 6(1)(f): our legitimate interest in delivering the website securely and protecting it from abuse</td></tr>
-<tr><td><strong>Delivering the free checklist you asked for</strong> (sign-up form, confirmation email, download link)</td>
-<td>Email address, first name (optional), date and time of sign-up and confirmation, the form used, technical data MailerLite records for the
+<tr><td><strong>Delivering the free checklist you asked for</strong> (sign-up form, delivery email, download link)</td>
+<td>Email address, first name (optional), date and time of sign-up (and of confirmation, if you ticked the marketing box), the form used, technical data MailerLite records for the
 sign-up (for example IP address), clicks on the link in the delivery email</td>
-<td>Art. 6(1)(b): providing the free checklist you requested. Keeping proof that the sign-up and confirmation were genuine: Art. 6(1)(f),
+<td>Art. 6(1)(b): providing the free checklist you requested. Keeping proof that the sign-up was genuine: Art. 6(1)(f),
 our legitimate interest in preventing abuse and demonstrating compliance. Links in the delivery email are tracked by our email provider to
 confirm delivery: Art. 6(1)(f); no profiling and no marketing use</td></tr>
 <tr><td><strong>Marketing emails</strong> (welcome series, a practical weekly email, news about our products, occasional offers)</td>
@@ -61,14 +61,15 @@ marketing is also required by Art. 398 of the Polish Electronic Communications L
 </tbody></table></div>
 <p><strong>Link clicks in marketing emails.</strong> If you ticked the box, our email provider records which links you click in our marketing emails;
 this is covered by your consent (Art. 6(1)(a)), and you can withdraw it at any time by unsubscribing. We do not track whether emails are opened.</p>
-<p><strong>Do you have to give us data?</strong> To get the free checklist you need to give and confirm your email address; your first name is optional.
+<p><strong>Do you have to give us data?</strong> To get the free checklist you need to give your email address; your first name is optional.
 <strong>Marketing consent is voluntary: you get the checklist whether or not you tick the box.</strong> To buy a product, the sales platform needs your
 email to deliver it.</p>
 
 <h2>4. Double opt-in, unsubscribing, withdrawing consent</h2>
 <ul>
-<li><strong>Double opt-in.</strong> After you submit the form, you receive a confirmation email. You are added only after you click the confirmation link.
-If you do not confirm, we send nothing else, and the unconfirmed sign-up is removed from our list within 30 days after sign-up and permanently erased
+<li><strong>Double opt-in for marketing emails.</strong> If you only ask for the free file (box not ticked), there is no confirmation step: we email you the file once and nothing else.
+If you tick the marketing box, you receive a confirmation email and are added to marketing emails only after you click the confirmation link.
+If you do not confirm, we send no marketing emails, and the unconfirmed sign-up is removed from our list within 30 days after sign-up and permanently erased
 by our email provider within a further 30 days (section 8).</li>
 <li><strong>Unsubscribing.</strong> Every marketing email has an unsubscribe link that works in one click. You can also reply “unsubscribe” or write to {E}.
 We act on it promptly; under CASL and CAN-SPAM, within 10 business days at the latest.</li>
@@ -143,8 +144,8 @@ with <strong>MailerLite, Inc.</strong> (USA) as data importer, and MailerLite, I
 <h2>8. How long we keep your data</h2>
 <ul>
 <li><strong>Website server logs:</strong> kept by GitHub for as long as its own policy states for security purposes; we do not access or store them ourselves.</li>
-<li><strong>Unconfirmed sign-ups</strong> (confirmation link not clicked): removed from our list within 30 days after sign-up and permanently erased by our email provider within a further 30 days.</li>
-<li><strong>Checklist-only sign-ups</strong> (confirmed, no marketing consent): removed from our list <strong>within 30 days after confirmation</strong> and permanently erased by our email provider within a further 30 days.</li>
+<li><strong>Unconfirmed marketing sign-ups</strong> (box ticked, confirmation link not clicked): removed from our list within 30 days after sign-up and permanently erased by our email provider within a further 30 days.</li>
+<li><strong>Checklist-only sign-ups</strong> (no marketing consent): removed from our list <strong>within 30 days after sign-up</strong> and permanently erased by our email provider within a further 30 days.</li>
 <li><strong>Marketing subscribers:</strong> until you unsubscribe or withdraw consent. After that we keep a minimal record (email, dates of consent and withdrawal,
 wording version) to show we respected your choice and to make sure we don’t email you again, for no longer than the limitation period for claims
 (generally up to 6 years under Polish law).</li>
