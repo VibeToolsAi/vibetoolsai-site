@@ -38,10 +38,10 @@ Jeśli mimo to wyślesz wypełnione treści, usuniemy je i nie zachowamy.</li>
 <tbody>
 <tr><td><strong>Wyświetlenie tej strony</strong></td><td>Adres IP, data i godzina, żądana podstrona, typ przeglądarki, zapisywane przez dostawcę hostingu w logach serwera</td>
 <td>Art. 6 ust. 1 lit. f: nasz prawnie uzasadniony interes w bezpiecznym udostępnianiu strony i ochronie przed nadużyciami</td></tr>
-<tr><td><strong>Dostarczenie zamówionej darmowej checklisty</strong> (formularz zapisu, e-mail potwierdzający, link do pobrania)</td>
-<td>Adres e-mail, imię (opcjonalnie), data i godzina zapisu i potwierdzenia, użyty formularz, dane techniczne zapisywane przez MailerLite
+<tr><td><strong>Dostarczenie zamówionej darmowej checklisty</strong> (formularz zapisu, e-mail z plikiem, link do pobrania)</td>
+<td>Adres e-mail, imię (opcjonalnie), data i godzina zapisu (i potwierdzenia, jeśli zaznaczysz zgodę marketingową), użyty formularz, dane techniczne zapisywane przez MailerLite
 (np. adres IP), kliknięcia w link w e-mailu z plikiem</td>
-<td>Art. 6 ust. 1 lit. b: dostarczenie checklisty, o którą prosisz. Przechowywanie dowodu, że zapis i potwierdzenie były prawdziwe: art. 6 ust. 1 lit. f,
+<td>Art. 6 ust. 1 lit. b: dostarczenie checklisty, o którą prosisz. Przechowywanie dowodu, że zapis był prawdziwy: art. 6 ust. 1 lit. f,
 nasz prawnie uzasadniony interes w zapobieganiu nadużyciom i wykazaniu zgodności z prawem. Kliknięcia w e-mailu z plikiem są rejestrowane, aby
 potwierdzić dostarczenie: art. 6 ust. 1 lit. f; bez profilowania i bez wykorzystania marketingowego</td></tr>
 <tr><td><strong>E-maile marketingowe</strong> (seria powitalna, praktyczny e-mail co tydzień, nowości o produktach, okazjonalne oferty)</td>
@@ -60,14 +60,15 @@ e-maila. Zgody na marketing elektroniczny wymaga też art. 398 Prawa komunikacji
 </tbody></table></div>
 <p><strong>Kliknięcia w e-mailach marketingowych.</strong> Jeśli zaznaczysz zgodę, nasz dostawca poczty rejestruje, w które linki klikasz w e-mailach
 marketingowych; obejmuje to Twoja zgoda (art. 6 ust. 1 lit. a), którą możesz wycofać w każdej chwili, wypisując się. Nie śledzimy otwarć e-maili.</p>
-<p><strong>Czy musisz podać dane?</strong> Aby otrzymać darmową checklistę, musisz podać i potwierdzić adres e-mail; imię jest opcjonalne.
+<p><strong>Czy musisz podać dane?</strong> Aby otrzymać darmową checklistę, musisz podać adres e-mail; imię jest opcjonalne.
 <strong>Zgoda marketingowa jest dobrowolna: checklistę dostajesz niezależnie od tego, czy zaznaczysz pole.</strong> Do zakupu platforma sprzedażowa
 potrzebuje Twojego e-maila, aby dostarczyć produkt.</p>
 
 <h2>4. Podwójne potwierdzenie, wypisanie się, wycofanie zgody</h2>
 <ul>
-<li><strong>Podwójne potwierdzenie.</strong> Po wysłaniu formularza dostajesz e-mail z prośbą o potwierdzenie. Dodajemy Cię dopiero po kliknięciu linku.
-Jeśli nie potwierdzisz, nic więcej nie wysyłamy, a niepotwierdzony zapis usuwamy z listy w ciągu 30 dni od zapisu, a dostawca poczty trwale go kasuje
+<li><strong>Podwójne potwierdzenie przy e-mailach marketingowych.</strong> Jeśli prosisz tylko o darmowy plik (pole niezaznaczone), nie ma kroku potwierdzenia: wysyłamy Ci plik jeden raz i nic więcej.
+Jeśli zaznaczysz zgodę marketingową, dostajesz e-mail z prośbą o potwierdzenie, a do e-maili marketingowych dodajemy Cię dopiero po kliknięciu linku.
+Jeśli nie potwierdzisz, nie wysyłamy e-maili marketingowych, a niepotwierdzony zapis usuwamy z listy w ciągu 30 dni od zapisu, a dostawca poczty trwale go kasuje
 w ciągu kolejnych 30 dni (sekcja 8).</li>
 <li><strong>Wypisanie się.</strong> Każdy e-mail marketingowy ma link do wypisania się działający jednym kliknięciem. Możesz też odpisać „unsubscribe”
 lub napisać na {E}. Działamy niezwłocznie; zgodnie z CASL i CAN-SPAM najpóźniej w ciągu 10 dni roboczych.</li>
@@ -142,8 +143,8 @@ załącznik 3) z <strong>MailerLite, Inc.</strong> (USA) jako importerem danych,
 <h2>8. Jak długo przechowujemy dane</h2>
 <ul>
 <li><strong>Logi serwera strony:</strong> przechowuje je GitHub przez okres określony w jego polityce, w celach bezpieczeństwa; sami ich nie pobieramy ani nie przechowujemy.</li>
-<li><strong>Niepotwierdzone zapisy:</strong> usuwane z listy w ciągu 30 dni od zapisu i trwale kasowane przez dostawcę poczty w ciągu kolejnych 30 dni.</li>
-<li><strong>Zapisy tylko po checklistę</strong> (potwierdzone, bez zgody marketingowej): usuwane z listy <strong>w ciągu 30 dni od potwierdzenia</strong> i trwale
+<li><strong>Niepotwierdzone zapisy marketingowe</strong> (pole zaznaczone, link niekliknięty): usuwane z listy w ciągu 30 dni od zapisu i trwale kasowane przez dostawcę poczty w ciągu kolejnych 30 dni.</li>
+<li><strong>Zapisy tylko po checklistę</strong> (bez zgody marketingowej): usuwane z listy <strong>w ciągu 30 dni od zapisu</strong> i trwale
 kasowane przez dostawcę poczty w ciągu kolejnych 30 dni.</li>
 <li><strong>Subskrybenci marketingowi:</strong> do wypisania się lub wycofania zgody. Potem zachowujemy minimalny zapis (e-mail, daty zgody i wycofania, wersja treści),
 aby wykazać, że uszanowaliśmy Twój wybór i nie pisać do Ciebie ponownie – nie dłużej niż okres przedawnienia roszczeń (co do zasady do 6 lat).</li>
