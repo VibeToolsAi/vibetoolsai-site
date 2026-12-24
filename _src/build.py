@@ -524,6 +524,9 @@ def build_product(slug):
     guarantee = ("Plik nie działa albo nie zgadza się z opisem? Napisz w ciągu 14 dni, poprawimy go lub zwrócimy pieniądze."
                  if pl else "File broken or not as described? Email within 14 days and we’ll fix, replace or refund it.")
     amount, cur = price_number(p)
+    if amount > 0:  # paid only: matches the 14-day withdrawal right in /terms/ (owner approved 24 Dec 2026)
+        guarantee += (" Konsumenci z UE mogą też odstąpić od umowy w ciągu 14 dni bez podania przyczyny."
+                      if pl else " EU consumers can also withdraw from the purchase within 14 days without giving a reason.")
     ld = {"@context": "https://schema.org", "@type": "Product", "name": title, "description": seo,
           "image": f"{DOMAIN}/assets/p/{main}.jpg" if main else None,
           "brand": {"@type": "Brand", "name": "VibeToolsAI"},
