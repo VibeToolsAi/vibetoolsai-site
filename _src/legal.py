@@ -197,7 +197,7 @@ trading under the brand VibeToolsAI. Correspondence address (including personal 
 
 TERMS_EN = f"""
 <h1>Terms</h1>
-<p class="meta">Last updated 24 December 2026</p>
+<p class="meta">Last updated 25 December 2026</p>
 <h2>About this website</h2>
 <p>getvibetoolsai.com is run by Seweryn Bałchan, trading as GreenGastro Seweryn Bałchan (NIP 5170419982), brand VibeToolsAI,
 P.O. Box 419, ul. Asnyka 9, 35-001 Rzeszów, Poland, {E}. The website presents our digital products and links to checkout.</p>
@@ -210,7 +210,7 @@ We are responsible for the content of the products and for product support.</p>
 <p><strong>Delivery.</strong> After a Stripe purchase you are taken straight to a download folder with your files (PDF and, where included, XLSX).
 Save the files or bookmark the folder. If you lose the link, write to {E} with your receipt and we will send it again.</p>
 <p>Prices shown here were checked on 21 November 2026. The price shown at checkout applies. Prices are in US dollars; customers in Poland may see prices
-in Polish złoty. Taxes may be added at checkout depending on your location.</p>
+in Polish złoty. Prices include applicable taxes.</p>
 <h2>Right of withdrawal</h2>
 <p>If you are a consumer in the EU, you can withdraw from your purchase within 14 days, without giving a reason, even if you have already downloaded the files.
 Email {E} to say you are withdrawing and include the email address you used at checkout. We will refund you using the same payment method, no later than
@@ -232,14 +232,14 @@ are produced by the AI tool you choose; check them before you use them.</p>
 TERMS_PL = f"""
 <section id="pl" lang="pl">
 <h1>Regulamin (wersja polska)</h1>
-<p class="meta">Aktualizacja: 24 grudnia 2026</p>
+<p class="meta">Aktualizacja: 25 grudnia 2026</p>
 <p>Serwis getvibetoolsai.com prowadzi Seweryn Bałchan, GreenGastro Seweryn Bałchan, NIP 5170419982 (marka VibeToolsAI), skrytka pocztowa 419,
 ul. Asnyka 9, 35-001 Rzeszów, {E}. Strona prezentuje produkty cyfrowe. Zakupy przyciskiem „Kup” na tej stronie przechodzą przez kasę <strong>Stripe</strong>
 (Stripe Managed Payments), a część produktów i wszystkie darmowe pliki są też dostępne na <strong>Gumroad</strong>. W obu przypadkach sprzedawcą
 w rozumieniu rozliczeń (merchant of record) jest odpowiednio Stripe lub Gumroad: przyjmuje płatność, nalicza podatek, wystawia potwierdzenie zakupu
 i obsługuje pytania o płatności, zwroty i reklamacje płatności. Za treść produktów i pomoc odpowiadamy my.</p>
 <p><strong>Dostawa.</strong> Po zakupie przez Stripe od razu trafiasz do folderu z plikami (PDF, a gdy jest w zestawie, także XLSX). Zapisz pliki albo
-dodaj folder do zakładek. Jeśli zgubisz link, napisz na {E} z potwierdzeniem zakupu, a wyślemy go ponownie. Ceny podajemy w dolarach amerykańskich;
+dodaj folder do zakładek. Jeśli zgubisz link, napisz na {E} z potwierdzeniem zakupu, a wyślemy go ponownie. Ceny podajemy w dolarach amerykańskich i zawierają one należny podatek;
 klienci w Polsce mogą widzieć cenę w złotych. Obowiązuje cena widoczna w kasie.</p>
 <p><strong>Prawo odstąpienia.</strong> Jeśli jesteś konsumentem, możesz odstąpić od umowy w ciągu 14 dni od zakupu, bez podawania przyczyny, także po pobraniu plików.
 Napisz na {E}, że odstępujesz od umowy, i podaj adres e-mail użyty przy zakupie. Pieniądze zwrócimy tą samą metodą płatności, najpóźniej 14 dni od otrzymania

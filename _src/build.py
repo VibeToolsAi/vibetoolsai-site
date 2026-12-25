@@ -183,7 +183,7 @@ def trust(pl=False):
               ("sheet", "Twoje dane zostają u Ciebie", "Pliki bez śledzenia")] if pl else
              [("download", "Instant digital download", "Your files open right after payment"),
               ("print", "Print it or fill it in", "PDF in US Letter + A4, plus spreadsheets"),
-              ("lock", "Secure checkout", "Secure Stripe checkout; sales tax handled for you"),
+              ("lock", "Secure checkout", "Secure Stripe checkout; price includes tax"),
               ("sheet", "Your details stay with you", "No tracking inside the files")])
     lis = "".join(f'<li>{ICON[i]}<span><strong>{e(a)}</strong>{e(b)}</span></li>' for i, a, b in items)
     return f'<ul class="trust" aria-label="{"Jak to działa" if pl else "How it works"}">{lis}</ul>'
@@ -484,7 +484,7 @@ def build_product(slug):
     rel = "\n".join(card(s, f"related-{slug}") for s in related)
     crumb_home = "/pl/" if pl else "/"
     dl = ("Natychmiastowe pobranie" if pl else "Instant digital download")
-    pay = (("Bezpieczna płatność Stripe: karta, Apple Pay, Google Pay" if pl else "Secure Stripe checkout; sales tax handled for you") if slug in STRIPE_LINKS
+    pay = (("Bezpieczna płatność Stripe: karta, Apple Pay, Google Pay" if pl else "Secure Stripe checkout; price includes tax") if slug in STRIPE_LINKS
            else ("Płatność i podatki obsługuje Gumroad" if pl else "Secure checkout on Gumroad; sales tax handled for you"))
     if p["free"] or slug not in STRIPE_LINKS:
         delivery = ("Po zakupie Gumroad wysyła e-mail z linkiem do plików. Pliki są też w Twojej bibliotece Gumroad." if pl else
