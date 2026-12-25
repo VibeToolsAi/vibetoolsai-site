@@ -13,7 +13,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from products import COLLECTIONS, STORE  # noqa: E402
 from stripe_links import STRIPE_LINKS
 from signup_forms import SIGNUP, ML_ACCOUNT  # noqa: E402
-from details import DETAILS, FREE  # noqa: E402
+from details import DETAILS, FREE, FREE_LEDE  # noqa: E402
 from legal import PRIVACY_EN, TERMS_EN, TERMS_PL  # noqa: E402
 from legal_pl import PRIVACY_PL  # noqa: E402
 
@@ -451,6 +451,7 @@ def build_product(slug):
     else:
         title, lede = p["name"], p["text"]
         seo = lede
+        lede = FREE_LEDE.get(p["slug"], lede)
         inside, specs, note = [], p["formats"], ""
         previews = [x for x in (f"{slug}-1", f"{slug}-2") if x in SIZES]
     camp = f"product-{slug}"

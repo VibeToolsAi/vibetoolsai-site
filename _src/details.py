@@ -9,8 +9,8 @@ DETAILS = {
     "before-after-legacy-bundle": {
         "title": "Before & After Legacy Bundle (US + Canada)",
         "seo": "Legacy planner, after death checklist and executor tracker bundle: printable PDF and spreadsheets for the US and Canada.",
-        "lede": "All three Kept Kindly planners in one purchase: record everything now with the Legacy Planner, "
-                "then hand your family the After Death Checklist and your executor the Estate Tracker.",
+        "lede": "One purchase for both moments: the planner you fill in now, and the checklists your family and "
+                "executor will need later. 94 printable pages and 3 spreadsheets.",
         "inside": [
             "Kept Kindly Legacy Planner: 46 pages + 25-sheet spreadsheet",
             "After Death Checklist for Family: 21 pages + 12-sheet spreadsheet",
@@ -26,8 +26,8 @@ DETAILS = {
     "kept-kindly-legacy-planner": {
         "title": "Kept Kindly Legacy Planner: End of Life Planner & Life Admin Binder",
         "seo": "Printable end of life planner and life admin binder for the US and Canada: contacts, accounts, insurance, wishes. 46-page PDF + spreadsheet.",
-        "lede": "One binder that tells your family what they would need to know: who to call, where the papers are, "
-                "which accounts exist and what you want. Fill it in by hand or in the spreadsheet, then review it once a year.",
+        "lede": "For households in the US and Canada where one person keeps track of everything. One binder shows your "
+                "family who to call, where the papers are, which accounts exist and what you want.",
         "inside": [
             "Emergency quick-reference summary", "Personal information, family & household", "Key contacts and professional advisors",
             "Where documents are kept", "Medical information, care preferences & advance directive",
@@ -338,4 +338,10 @@ FREE = {
         "Pięć gotowych procesów z ChatGPT i Claude, z krokami i promptami, na pierwszy tydzień pracy z AI.", "ai-w-malej-firmie"),
     "ogloszenie-ktore-sprzedaje": ("5 promptów na ogłoszenie, które sprzedaje", "pl",
         "Pięć promptów, które z suchych danych o mieszkaniu robią ogłoszenie gotowe do publikacji.", "agent-nieruchomosci-25-promptow"),
+}
+
+# Sentence under the H1 on free product pages when it should differ from the SEO description and shop card.
+FREE_LEDE = {
+    "hlzeqi": "If something happened tonight, would your family know where the papers are? "
+              "Write down where 12 of them are kept. One page, free.",
 }
